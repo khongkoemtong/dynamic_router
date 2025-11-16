@@ -4,9 +4,9 @@ import { useParams } from 'react-router-dom'
 import { Link } from 'react-router-dom';
 
 function Detailpage1() {
-  const {id} =useParams();
+  const {stock} =useParams();
 
-  const items = card.find((item)=>item.id === parseInt(id));
+  const items = card.find((item)=>item.stock === parseInt(stock));
 
   if (!items) return <h1>Can not find data</h1>
   
@@ -14,7 +14,7 @@ function Detailpage1() {
     <div>
        
                     <div className='flex justify-center items-center h-[100vh]' >
-                        <Link to={`/Home/${items.id}`}>
+                        <Link to={`/${items.stock}`}>
                             <div className=' border-2 gap-3 w-[80%] flex justify-center '>
                                 <img src={items.image} alt="" style={{ height: "300px", width: "100%" }} />
                                 <div className='p-4'>

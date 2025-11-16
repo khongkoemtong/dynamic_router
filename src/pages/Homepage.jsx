@@ -11,7 +11,7 @@ function Homepage() {
             {
                 card.map(item => (
                     <div>
-                        <Link to={`/Home/${item.id}`}>
+                        <Link to={`/${item.stock}`}>
                             <div className=' border-2 gap-3 w-[300px] '>
                                 <img src={item.image} alt="" style={{ height: "300px", width: "100%" }} />
                                 <div className='p-4'>

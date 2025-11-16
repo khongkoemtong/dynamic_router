@@ -11,9 +11,8 @@ function Router() {
     <div>
         <BrowserRouter>
         <Routes>
-            <Route path='/Home' element={<Homepage/>}/>
-            <Route path='/Home/:id' element={<Detailpage1/>}/>
-
+            <Route path='/' element={<Homepage/>}/>
+            <Route path='/:stock' element={<Detailpage1/>}/>
         </Routes>
         </BrowserRouter>
       
