@@ -5,8 +5,9 @@ import './index.css'
 import Router from './router/Router'
 import Card from './pages/FetchJson'
 import FetchJson from './pages/FetchJson'
+import Asy from './FetchAPI/Asy'
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <FetchJson/>
+    <Asy/>
   </StrictMode>,
 )
